@@ -1,5 +1,5 @@
 """
-SOPVid — Full Pipeline Runner
+SOPVid - Full Pipeline Runner
 Usage: python run_pipeline.py --sop "path/to/your_sop.pdf"
 """
 
@@ -57,7 +57,7 @@ def run(sop_path: str):
 
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser(description="SOPVid — SOP to Training Video Pipeline")
+    parser = argparse.ArgumentParser(description="SOPVid - SOP to Training Video Pipeline")
     parser.add_argument("--sop", required=True, help="Path to the input SOP PDF file")
     args = parser.parse_args()
     run(args.sop)

@@ -13,7 +13,7 @@ build/
 venv/
 env/
 
-# Output artifacts (large files — don't commit)
+# Output artifacts (large files - don't commit)
 sop_outputs/
 sop_inputs/*.pdf
 

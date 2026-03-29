@@ -4,7 +4,7 @@ azure-cognitiveservices-speech>=1.36.0
 python-dotenv>=1.0.0
 
 # PDF Processing
-pymupdf>=1.24.0        # fitz — PDF text and image extraction
+pymupdf>=1.24.0        # fitz - PDF text and image extraction
 Pillow>=10.0.0         # Image I/O
 
 # NLP

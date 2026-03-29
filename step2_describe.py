@@ -78,7 +78,7 @@ def add_image_description(image_folder: str, json_path: str):
             image_path = image_folder / image_name
 
             if not image_path.exists():
-                print(f"❌ Image not found: {image_path} — marking as NA")
+                print(f"❌ Image not found: {image_path} - marking as NA")
                 img["description"] = "NA"
                 continue
 
@@ -121,7 +121,7 @@ def add_image_description(image_folder: str, json_path: str):
                     print("Token usage info not found in response.")
 
             except Exception as e:
-                print(f"❌ Failed: {image_name} — {e}")
+                print(f"❌ Failed: {image_name} - {e}")
                 img["description"] = f"Error: {e}"
 
     # Save back to the same JSON
