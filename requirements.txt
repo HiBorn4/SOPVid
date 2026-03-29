@@ -1,0 +1,14 @@
+# Core AI & Azure SDKs
+openai>=1.30.0
+azure-cognitiveservices-speech>=1.36.0
+python-dotenv>=1.0.0
+
+# PDF Processing
+pymupdf>=1.24.0        # fitz — PDF text and image extraction
+Pillow>=10.0.0         # Image I/O
+
+# NLP
+nltk>=3.8.0            # Sentence tokenization for subtitles
+
+# Video Generation
+moviepy>=2.0.0         # Scene rendering & clip concatenation
